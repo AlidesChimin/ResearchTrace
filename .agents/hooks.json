@@ -1,0 +1,30 @@
+{
+  "researchtrace-audit": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "bash ./run_python.sh ./hooks/audit_hook.py",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "run_command|write_file|edit_file|call_mcp_tool|mcp_.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ./run_python.sh ./hooks/audit_hook.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "bash ./run_python.sh ./hooks/audit_hook.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

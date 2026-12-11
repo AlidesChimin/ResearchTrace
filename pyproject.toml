@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "researchtrace"
+version = "0.4.0"
+description = "Ambiente local para transparência, rastreabilidade e auditabilidade do uso de IA generativa em pesquisa científica."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  { name = "Alides Baptista Chimin Junior" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+xlsx = ["openpyxl>=3.1.0"]
+postgres = ["psycopg[binary]>=3.1.0"]
+scientific = [
+  "numpy>=1.26.0",
+  "pandas>=2.1.0",
+  "matplotlib>=3.8.0",
+]
+all = [
+  "openpyxl>=3.1.0",
+  "psycopg[binary]>=3.1.0",
+  "numpy>=1.26.0",
+  "pandas>=2.1.0",
+  "matplotlib>=3.8.0",
+]
+
+[project.urls]
+Homepage = "https://territoriolivre.net"
+Repository = "https://github.com/AlidesChimin/ResearchTrace"
+Documentation = "https://doi.org/10.5281/zenodo.25098556"
+
+[project.scripts]
+researchtrace = "researchtrace.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["researchtrace*"]

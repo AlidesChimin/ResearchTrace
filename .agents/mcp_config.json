@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "researchtrace": {
+      "command": "bash",
+      "args": [
+        ".agents/run_python.sh",
+        "-m",
+        "researchtrace.mcp_server"
+      ],
+      "env": {
+        "PYTHONUTF8": "1",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

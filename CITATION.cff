@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+title: "ResearchTrace Workspace"
+message: >-
+  If you use ResearchTrace Workspace, please cite this software and the
+  independent Technical and Methodological Manual listed in references.
+type: software
+version: "0.4.0"
+date-released: "2026-12-11"
+license: "MIT"
+url: "https://territoriolivre.net"
+repository-code: "https://github.com/AlidesChimin/ResearchTrace"
+authors:
+  - family-names: "Chimin Junior"
+    given-names: "Alides Baptista"
+    orcid: "https://orcid.org/0000-0002-7436-390X"
+    affiliation: "Território Livre (https://territoriolivre.net)"
+keywords:
+  - research transparency
+  - artificial intelligence
+  - computational provenance
+  - scientific auditability
+  - reproducibility
+  - scientific integrity
+  - task-specific computational instruments
+abstract: >-
+  ResearchTrace Workspace (0.4.0) is an optional local computational
+  implementation of the ResearchTrace systematic approach to transparent and
+  auditable AI-assisted scientific instrumentation, publicly presented through
+  Território Livre (https://territoriolivre.net). It provides SHA-256 chained
+  JSONL provenance records, bubblewrap-protected script execution on Ubuntu
+  Linux, metadata-first source inspection, a local Tkinter visual explorer, a
+  stdio MCP server (revision 2024-11-05), and optional Antigravity hooks and
+  specialized agents.
+references:
+  - type: manual
+    title: "ResearchTrace: sistemática de instrumentação científica assistida por inteligência artificial — Manual técnico e metodológico"
+    authors:
+      - family-names: "Chimin Junior"
+        given-names: "Alides Baptista"
+        orcid: "https://orcid.org/0000-0002-7436-390X"
+        affiliation: "Universidade Estadual do Centro-Oeste (UNICENTRO)"
+    version: "1.0"
+    year: 2026
+    doi: "10.5281/zenodo.25098556"
+    url: "https://doi.org/10.5281/zenodo.25098556"
+    license: "CC-BY-4.0"
+    notes: "First edition (Portuguese); concept DOI: 10.5281/zenodo.25098555."

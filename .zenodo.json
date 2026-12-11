@@ -1,0 +1,48 @@
+{
+  "title": "ResearchTrace Workspace",
+  "description": "<p><strong>ResearchTrace Workspace</strong> (version 0.4.0) is an optional local computational implementation of the ResearchTrace systematic approach to transparent and auditable AI-assisted scientific instrumentation, publicly presented through <a href=\"https://territoriolivre.net\">Território Livre</a>. It provides SHA-256 chained JSONL provenance logs, bubblewrap-protected local script execution on Ubuntu Linux, metadata-only default source inspection (CSV, XLSX, SQLite, optional PostgreSQL), a local Tkinter visual explorer, a pure-Python stdio MCP server (specification revision 2024-11-05), and optional Antigravity lifecycle hooks and specialized agents. Methodological documentation is published independently in the Technical and Methodological Manual (v. 1.0, DOI: <a href=\"https://doi.org/10.5281/zenodo.25098556\">10.5281/zenodo.25098556</a>; concept DOI: 10.5281/zenodo.25098555).</p><hr><p>O <strong>ResearchTrace Workspace</strong> (versão 0.4.0) é uma implementação computacional local facultativa da sistemática ResearchTrace de instrumentação científica assistida por inteligência artificial orientada pela transparência e pela auditabilidade, divulgada publicamente por meio do <a href=\"https://territoriolivre.net\">Território Livre</a>. Oferece registros de proveniência em JSONL encadeado por SHA-256, execução protegida com bubblewrap em Ubuntu Linux, inspeção orientada a metadados (CSV, XLSX, SQLite e PostgreSQL opcional), Explorador Visual local em Tkinter, servidor MCP via stdio (revisão 2024-11-05) e hooks e agentes especializados opcionais para o Antigravity. A fundamentação metodológica encontra-se publicada de forma independente no Manual Técnico e Metodológico (v. 1.0, DOI: <a href=\"https://doi.org/10.5281/zenodo.25098556\">10.5281/zenodo.25098556</a>; DOI conceitual: 10.5281/zenodo.25098555).</p>",
+  "upload_type": "software",
+  "version": "0.4.0",
+  "publication_date": "2026-12-11",
+  "access_right": "open",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Chimin Junior, Alides Baptista",
+      "affiliation": "Território Livre (https://territoriolivre.net)",
+      "orcid": "0000-0002-7436-390X"
+    }
+  ],
+  "keywords": [
+    "ResearchTrace",
+    "ResearchTrace Workspace",
+    "Território Livre",
+    "AI-assisted scientific instrumentation",
+    "computational provenance",
+    "scientific auditability",
+    "research transparency",
+    "reproducibility",
+    "task-specific computational instruments",
+    "instrumentos computacionais circunstanciais",
+    "Model Context Protocol"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25098556",
+      "relation": "isDocumentedBy",
+      "scheme": "doi",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "identifier": "https://github.com/AlidesChimin/ResearchTrace",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://territoriolivre.net",
+      "relation": "isPartOf",
+      "scheme": "url"
+    }
+  ],
+  "language": "por"
+}

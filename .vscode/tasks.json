@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ResearchTrace: Abrir Explorador Visual",
+      "type": "shell",
+      "command": "python3 -m researchtrace --root . explorer",
+      "problemMatcher": []
+    },
+    {
+      "label": "ResearchTrace: Executar Testes",
+      "type": "shell",
+      "command": "python3 -m unittest discover -s tests -v",
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ResearchTrace: Executar Demonstrações Sintéticas",
+      "type": "shell",
+      "command": "python3 examples/run_demos.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "ResearchTrace: Verificar Auditoria e Gerar Relatório",
+      "type": "shell",
+      "command": "python3 -m researchtrace --root . verify && python3 -m researchtrace --root . report",
+      "problemMatcher": []
+    }
+  ]
+}

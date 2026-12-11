@@ -1,0 +1,16 @@
+{
+  "name": "ResearchTrace",
+  "version": "0.4.0",
+  "audit_events": "audit/events.jsonl",
+  "retention_policy": "Definida pelo pesquisador e pela instituição; o sistema não elimina registros automaticamente.",
+  "default_mode": "protected",
+  "supported_sources": ["postgresql", "sqlite", "csv", "xlsx", "text"],
+  "external_ai_integrations": ["antigravity-mcp-stdio", "antigravity-lifecycle-hooks"],
+  "privacy": {
+    "credentials_in_events": false,
+    "raw_scientific_content_in_events": "only_when_explicitly_authorized",
+    "metadata_only_inspection_default": true,
+    "restrictive_terminal_output_default": true,
+    "sanitized_export": true
+  }
+}
