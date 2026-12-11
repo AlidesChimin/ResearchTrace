@@ -5,6 +5,7 @@
 - **Identidade pública de divulgação do software:** [Território Livre](https://territoriolivre.net)
 - **Autoria individual:** Alides Baptista Chimin Junior (ORCID: `0000-0002-7436-390X`)
 - **Licença do software:** [MIT](LICENSE) (veja também [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md))
+- **DOI do software (`v0.4.0`):** `10.5281/zenodo.25103096` — https://doi.org/10.5281/zenodo.25103096 (DOI conceitual: `10.5281/zenodo.25103095`)
 
 O **ResearchTrace** é uma sistemática de instrumentação científica assistida por inteligência artificial, orientada pela transparência e pela auditabilidade dos procedimentos e centrada nos **instrumentos computacionais circunstanciais** (scripts, consultas e pequenos programas criados para necessidades específicas da investigação).
 

@@ -6,6 +6,7 @@ message: >-
 type: software
 version: "0.4.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25103096"
 license: "MIT"
 url: "https://territoriolivre.net"
 repository-code: "https://github.com/AlidesChimin/ResearchTrace"
