@@ -41,11 +41,11 @@ O ResearchTrace organiza-se em torno de **dez princípios metodológicos** e **t
 
 A sistemática **ResearchTrace** dispõe de documentação metodológica e técnica publicada de forma independente no Zenodo em acesso aberto (**CC BY 4.0**), que pode ser citada independentemente da utilização do **ResearchTrace Workspace**:
 
-- **DOI da primeira edição (v. 1.0, dez. 2026):** `10.5281/zenodo.25098556` — https://doi.org/10.5281/zenodo.25098556
+- **DOI do manual (v. 1.1, 14 dez. 2026):** `10.5281/zenodo.25204205` — https://doi.org/10.5281/zenodo.25204205
 - **DOI conceitual (todas as versões):** `10.5281/zenodo.25098555` — https://doi.org/10.5281/zenodo.25098555
-- **Referência ABNT:** CHIMIN JUNIOR, Alides Baptista. **ResearchTrace**: sistemática de instrumentação científica assistida por inteligência artificial: manual técnico e metodológico. 1. ed. (v. 1.0). Irati: UNICENTRO / Zenodo, dez. 2026. DOI: https://doi.org/10.5281/zenodo.25098556.
+- **Referência ABNT:** CHIMIN JUNIOR, Alides Baptista. **ResearchTrace**: sistemática de instrumentação científica assistida por inteligência artificial: manual técnico e metodológico. 1. ed. (v. 1.1). Irati: Edição do autor / Zenodo, dez. 2026. DOI: https://doi.org/10.5281/zenodo.25204205.
 
-*(O DOI acima identifica exclusivamente o manual técnico; o software ResearchTrace Workspace receberá DOI próprio quando for publicado oficialmente no Zenodo.)*
+A versão 1.1 incorpora orientações da **Portaria CAPES nº 494/2026** sobre declaração de uso de IA, verificação humana e documentação dos procedimentos de pesquisa. A atualização é exclusiva do manual. Para citar a implementação computacional, use o [DOI do ResearchTrace Workspace 0.4.0](https://doi.org/10.5281/zenodo.25103096).
 
 ## Instalação e verificação rápida (Ubuntu Linux)
 
@@ -105,11 +105,11 @@ O ResearchTrace insere-se em um movimento contemporâneo e plural de pesquisador
 
 A publicação pública do ResearchTrace organiza-se em três produtos complementares:
 
-1. **Manual técnico e metodológico (já publicado no Zenodo, 1ª edição, v. 1.0, CC BY 4.0):** `https://doi.org/10.5281/zenodo.25098556` (DOI conceitual: `https://doi.org/10.5281/zenodo.25098555`);
+1. **Manual técnico e metodológico (já publicado no Zenodo, 1ª edição, v. 1.1, CC BY 4.0):** `https://doi.org/10.5281/zenodo.25204205` (DOI conceitual: `https://doi.org/10.5281/zenodo.25098555`);
 2. **Distribuição computacional do ResearchTrace Workspace `0.4.0`** (código-fonte, protocolos, agentes opcionais e documentação técnica do repositório; licença **MIT**; identidade pública de divulgação: [Território Livre](https://territoriolivre.net));
 3. **Artigo científico futuro** (a ser elaborado posteriormente pelo autor).
 
-Ao utilizar depósitos no Zenodo, distingue-se o **DOI de conceito** (*concept DOI*, que resolve sempre para a versão mais recente de um depósito) do **DOI de versão** (*version DOI*, que identifica de modo imutável uma edição específica citada em uma pesquisa). Nenhum DOI é atribuído antes da publicação efetiva.
+Ao utilizar depósitos no Zenodo, distingue-se o **DOI de conceito** (*concept DOI*, que resolve sempre para a versão mais recente de um depósito) do **DOI de versão** (*version DOI*, que identifica de modo imutável uma edição específica citada em uma pesquisa).
 
 ## Uso de IA no desenvolvimento, licença e reutilização
 

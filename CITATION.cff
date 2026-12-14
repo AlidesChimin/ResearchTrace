@@ -40,9 +40,9 @@ references:
         given-names: "Alides Baptista"
         orcid: "https://orcid.org/0000-0002-7436-390X"
         affiliation: "Universidade Estadual do Centro-Oeste (UNICENTRO)"
-    version: "1.0"
+    version: "1.1"
     year: 2026
-    doi: "10.5281/zenodo.25098556"
-    url: "https://doi.org/10.5281/zenodo.25098556"
+    doi: "10.5281/zenodo.25204205"
+    url: "https://doi.org/10.5281/zenodo.25204205"
     license: "CC-BY-4.0"
     notes: "First edition (Portuguese); concept DOI: 10.5281/zenodo.25098555."
